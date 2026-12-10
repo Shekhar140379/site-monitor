@@ -2,16 +2,16 @@
   "last_heartbeat": "2026-12-10",
   "sites": {
     "GSPL Trans website": {
-      "last_alert": 1796896513.847977,
-      "reason": "Server returned HTTP 404 Not Found",
-      "since": 1796896513.847977,
-      "status": "DOWN"
+      "last_alert": 1796896831.5452564,
+      "reason": "OK",
+      "since": 1796896831.5452564,
+      "status": "UP"
     },
     "GSPL Trans website (www)": {
-      "last_alert": 1796896513.847977,
-      "reason": "Server returned HTTP 404 Not Found",
-      "since": 1796896513.847977,
-      "status": "DOWN"
+      "last_alert": 1796896831.5452564,
+      "reason": "OK",
+      "since": 1796896831.5452564,
+      "status": "UP"
     }
   }
 }
