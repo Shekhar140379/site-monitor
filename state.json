@@ -2,16 +2,16 @@
   "last_heartbeat": "2026-12-22",
   "sites": {
     "GSPL Trans website": {
-      "last_alert": 1797930617.4602833,
-      "reason": "Server returned HTTP 503 Service Unavailable",
-      "since": 1797930617.4602833,
-      "status": "DOWN"
+      "last_alert": 1797932418.4820182,
+      "reason": "OK",
+      "since": 1797932418.4820182,
+      "status": "UP"
     },
     "GSPL Trans website (www)": {
-      "last_alert": 1797930617.4602833,
-      "reason": "Server returned HTTP 503 Service Unavailable",
-      "since": 1797930617.4602833,
-      "status": "DOWN"
+      "last_alert": 1797932418.4820182,
+      "reason": "OK",
+      "since": 1797932418.4820182,
+      "status": "UP"
     }
   }
 }
