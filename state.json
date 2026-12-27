@@ -8,8 +8,8 @@
       "status": "DOWN"
     },
     "GSPL Trans website (www)": {
-      "last_alert": 1798379716.1736417,
-      "reason": "Server returned HTTP 503 Service Unavailable",
+      "last_alert": 1798380618.6978822,
+      "reason": "Server returned HTTP 500 Internal Server Error",
       "since": 1798379716.1736417,
       "status": "DOWN"
     }
