@@ -2,10 +2,10 @@
   "last_heartbeat": "2026-12-31",
   "sites": {
     "GSPL Trans website": {
-      "last_alert": 1798381515.636506,
-      "reason": "OK",
-      "since": 1798381515.636506,
-      "status": "UP"
+      "last_alert": 1798706417.082331,
+      "reason": "Very slow: page took 11.5s to load",
+      "since": 1798706417.082331,
+      "status": "WARN"
     },
     "GSPL Trans website (www)": {
       "last_alert": 1798381515.636506,
